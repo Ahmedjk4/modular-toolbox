@@ -22,6 +22,21 @@ I wanted to use the same toolbox for different things. Swapping the insert lets 
 - [License](LICENSE)
 - [Printables model](https://www.printables.com/model/1857008-a-modular-toolbox)
 
+## Bill of materials
+
+| Part | Qty | Material | Est. total |
+| --- | ---: | --- | ---: |
+| [Box](STEP/box.STEP) | 1 | PLA | $28.57 |
+| [Lid](STEP/lid.STEP) | 1 | PLA | $23.86 |
+| [Lid lock](STEP/Lock.STEP) | 2 | PLA | $0.24 |
+| [Module A](STEP/Module%20A.STEP) | 1 | PLA | $53.14 |
+| [Module B](STEP/Module%20B.STEP) | 1 | PLA | $53.52 |
+| **Printed parts subtotal** | **6** | | **$159.33** |
+
+The PLA estimate uses solid part volumes and [Print Legion's rate](https://printlegion.hackclub.com/docs/printers) of $0.05 per gram. The final price depends on slicer settings and shipping. The total includes both inserts.
+
+[Download BOM.csv](BOM.csv)
+
 ### Build status
 
 This is a CAD model. I haven't tested how the lid or inserts fit.
