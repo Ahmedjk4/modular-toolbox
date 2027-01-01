@@ -1,19 +1,18 @@
 # Modular Toolbox
 
-A toolbox designed in SolidWorks with a locking lid, a holding flap, and two interchangeable inserts.
+I designed a toolbox in SolidWorks with a locking lid and two inserts that fit in the same box.
 
 ![Open toolbox and its two inserts](modular-toolbox.png)
 
 ## Why I Built This
 
-I wanted one box that could hold different kinds of items without having to redesign it every time. The project gave me practice fitting the lid, locks, and removable inserts into the same enclosure.
+I wanted to use the same toolbox for different things. Swapping the insert lets me go from sorting small items to storing things that need more room.
 
 ## Functions & Components
 
-- Box and lid — Form the enclosure and cover the insert.
-- Locks and holding flap — Close the lid and provide a place to grip the box.
-- Module A — Organizes smaller items using rectangular, square, and circular openings.
-- Module B — Uses three larger compartments for items that need more room.
+- The lid locks shut, and the flap gives you somewhere to grip the box.
+- Module A has rectangular, square, and round openings for small items.
+- Module B has three bigger compartments.
 
 ## CAD files
 
@@ -25,7 +24,7 @@ I wanted one box that could hold different kinds of items without having to rede
 
 ### Build status
 
-- CAD design. Physical fit and operation have not been verified.
+This is a CAD model. I haven't tested how the lid or inserts fit.
 
 ### Hack Club Phantom
 
